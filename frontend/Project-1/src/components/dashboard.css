@@ -1,0 +1,145 @@
+.dashboard {
+    min-height: 100vh;
+
+    background: #f4f6f8;
+}
+
+
+/* Navbar */
+
+.navbar {
+    height: 70px;
+
+    padding: 0 40px;
+
+    background: #646cff;
+
+    color: white;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+}
+
+
+.navbar h2 {
+    margin: 0;
+}
+
+
+.navbar button {
+    padding: 10px 20px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    background: white;
+
+    color: #646cff;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+
+.navbar button:hover {
+    background: #eeeeee;
+}
+
+
+/* Dashboard content */
+
+.dashboard-content {
+    padding: 50px;
+}
+
+
+.dashboard-content h1 {
+    color: #333;
+
+    margin-bottom: 10px;
+}
+
+
+.subtitle {
+    color: #666;
+
+    font-size: 18px;
+}
+
+
+/* Cards */
+
+.details-container {
+    display: flex;
+
+    gap: 25px;
+
+    margin-top: 40px;
+
+    flex-wrap: wrap;
+}
+
+
+.detail-card {
+    width: 280px;
+
+    padding: 25px;
+
+    background: white;
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+.detail-card h3 {
+    color: #646cff;
+
+    margin-top: 0;
+}
+
+
+.detail-card p {
+    color: #555;
+
+    line-height: 1.6;
+}
+
+
+/* Not logged in */
+
+.not-logged-in {
+    min-height: 100vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+}
+
+
+.not-logged-in button {
+    padding: 12px 25px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    background: #646cff;
+
+    color: white;
+
+    cursor: pointer;
+}
