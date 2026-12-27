@@ -24,6 +24,7 @@ app.use("/api/attendance", attendanceRoutes);
 app.use("/api/leaves", leaveRoutes);
 app.use("/api/payroll", payrollRoutes);
 app.use("/api/dashboard", dashboardRoutes);
+/-----get---/
 
 app.get("/", (req, res) => res.send("HRMS API is running..."));
 
